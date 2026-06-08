@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <!-- Google Inputs -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Navbar -->
+    <nav>
+        <h1>Ryan Kilkenny</h1>
+        <ul>
+            <li>
+                <span class="material-symbols-outlined">
+                    home
+                </span>
+                <a href="/index.html">Home</a>
+            </li>
+            <li>
+                <span class="material-symbols-outlined">
+                    badge
+                </span>
+                <a href="/about-me.html">About Me</a>
+            </li>
+            <li>
+                <span class="material-symbols-outlined">
+                    work
+                </span>
+                <a href="#projects">Projects</a>
+            </li>
+            <li>
+                <span class="material-symbols-outlined">
+                    joystick
+                </span>
+                <a href="#demos">Demos</a>
+            </li>
+            <li>
+                <span class="material-symbols-outlined">
+                    contacts_product
+                </span>
+                <a href="#contact">Contact</a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <img src="images/Cartoon-me.png" class="me-image" alt="Image of me" />
+        <div class="hero-text">
+            <h2>Hi, I'm <span id="hero-span">Ryan Kilkenny</span></h2>
+            <p>
+                I am currently <span>teaching myself</span> the skills required to become a <span>Full‑Stack Developer</span>, driven by <span>a strong passion for coding</span> and <span>creative problem‑solving</span>. I enjoy building projects that challenge me to think differently and grow technically. <span>My goal is to turn this hobby into a long‑term career</span> where I can contribute to meaningful, well‑crafted digital experiences.
+            </p>
+        </div>
+        <a href="#projects" class="btn">View My Work</a>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+
+        <div class="card">
+            <img src="images/projects-screenshots/mood-gen-excited.png" class="project-img" alt="Moody Blues" />
+            <h3>Moody Blues</h3>
+            <p>
+                The Mood Generator was created as a simple tool that randomly selects and displays a mood, giving users a quick spark of inspiration or reflection.
+            </p>
+            <a href="moody-blues-info.html" class="btn">Enter</a>
+        </div>
+
+        <div class="card">
+            <img src="images/coming-soon-img.png" class="project-img" alt="coming soon image" />
+            <h3>Project Two</h3>
+            <p>Coming Soon.</p>
+        </div>
+    </section>
+
+    <section class="demos" id="demos">
+        <div class="card">
+            <h3>Calculator</h3>
+            <p>A simple calculator built to demonstrate how JavaScript handles user input, updates the DOM, and performs real‑time mathematical operations. This project shows my understanding of core programming concepts such as event handling, state management and operator logic.</p>
+
+            <div class="calculator" id="calculator">
+                <div id="display">0</div>
+
+                <div class="keys" id="keys">
+                    <button class="key">9</button>
+                    <button class="key">8</button>
+                    <button class="key">7</button>
+                    <button class="key operator">+</button>
+
+                    <button class="key">6</button>
+                    <button class="key">5</button>
+                    <button class="key">4</button>
+                    <button class="key operator">-</button>
+
+                    <button class="key">3</button>
+                    <button class="key">2</button>
+                    <button class="key">1</button>
+                    <button class="key operator">X</button>
+
+                    <button class="key operator">/</button>
+                    <button class="key">0</button>
+                    <button class="key">.</button>
+                    <button class="key clear">C</button>
+
+                    <button class="key operator">=</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Rock, Paper, Scissors (vs CPU)</h3>
+            <p>This mini‑game was built to demonstrate my ability to combine interactive UI design with clear game logic. It showcases event handling, state management, DOM updates, and responsive visual feedback — all wrapped in a polished, modern interface that fits the aesthetic of my portfolio.</p>
+
+            <div class="rps-game">
+                <h3>Rock • Paper • Scissors</h3>
+
+                <div class="rps-screen">
+                    <p id="rps-message">Make your move!</p>
+                    <div class="rps-choices">
+                        <span id="player-choice">❔</span>
+                        <span id="computer-choice">❔</span>
+                    </div>
+                </div>
+
+                <div class="rps-buttons">
+                    <button class="rps-btn" data-move="rock">🪨</button>
+                    <button class="rps-btn" data-move="paper">📄</button>
+                    <button class="rps-btn" data-move="scissors">✂️</button>
+                </div>
+
+                 <div class="rps-scoreboard">
+                    <p>You: <span id="player-score">0</span></p>
+                    <p>Computer: <span id="computer-score">0</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="margin-top: 4rem;">
+        <h2>Contact Me</h2>
+        <p>Email: R_Kilkenny@outlook.com</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>created by Ryan Kilkenny. 2025</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
